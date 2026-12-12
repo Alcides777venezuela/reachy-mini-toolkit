@@ -12,3 +12,14 @@ salida_*.wav
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Secretos locales
+.env
+
+# Contactos captados en feria: datos personales, nunca al repo
+contactos-feria.jsonl
+
+# Fase 3: datos locales del stand, nunca al repo
+eventos-stand.jsonl
+estado-panel.json
+pendientes-sync.jsonl
